@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TMC2209")(type "KiCad")(uri "${KIPRJMOD}/Footprint/TMC2209/TMC2209_SILENTSTEPSTICK.kicad_sym")(options "")(descr ""))
+  (lib (name "tux")(type "KiCad")(uri "${KIPRJMOD}/Footprint/Tux/tux.kicad_sym")(options "")(descr ""))
+  (lib (name "SKRKAEE020")(type "KiCad")(uri "${KIPRJMOD}/Footprint/Bouton/SKRKAEE020.kicad_sym")(options "")(descr ""))
+  (lib (name "TMC2209_SILENTSTEPSTICK")(type "KiCad")(uri "${KIPRJMOD}/Footprint/TMC2209/TMC2209_SILENTSTEPSTICK.kicad_sym")(options "")(descr ""))
+)
